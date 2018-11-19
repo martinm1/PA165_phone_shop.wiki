@@ -24,5 +24,7 @@ For the reason we have 6 entities in our system and we are 4 members of the team
 
 ![](https://raw.githubusercontent.com/martinm1/PA165_phone_shop/master/Diagramy/sheetPhoneShop.png)
 
+MILESTONE 2 DIVISION OF LABOUR:
+![](https://raw.githubusercontent.com/martinm1/PA165_phone_shop/holecko_first_milestone/Diagramy/Milestone2DivisionOfLabour.png)
 
 NOTE1: For project to properly work you have to install lombok plugin into your IDE
