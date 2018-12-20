@@ -31,3 +31,6 @@ MILESTONE 3 DIVISION OF LABOUR:
 ![Milestone_3](https://raw.githubusercontent.com/martinm1/PA165_phone_shop/holecko_first_milestone/Diagramy/milestone3.png)
 
 NOTE1: For project to properly work you have to install lombok plugin into your IDE
+
+Run with commands:
+`mvn clean install && cd spring-mvc && mvn cargo:run`
