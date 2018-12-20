@@ -34,3 +34,6 @@ NOTE1: For project to properly work you have to install lombok plugin into your 
 
 Run with commands:
 `mvn clean install && cd spring-mvc && mvn cargo:run`
+
+User login: neco@seznam.cz, password: heslo
+Admin login: admin@admin.cz, password: heslo
