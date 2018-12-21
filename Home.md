@@ -38,3 +38,5 @@ Run with commands:
 User login: neco@seznam.cz, password: heslo
 
 Admin login: admin@admin.cz, password: heslo
+
+We are sorry for today (21.12.2018) commit, but one student send us message, that he cant build our project. On our computer it works, but not on his. We found and removed the problem. 
